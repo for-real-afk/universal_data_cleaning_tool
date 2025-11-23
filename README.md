@@ -178,7 +178,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For issues, questions, or suggestions:
 - Open an issue on [GitHub Issues](https://github.com/yourusername/data-cleaner-app/issues)
-- Contact: your.email@example.com
+- Contact: ironman.primus@gmail.com
 
 ## 🙏 Acknowledgments
 
